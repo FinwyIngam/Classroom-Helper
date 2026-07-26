@@ -14,7 +14,7 @@ templates = Jinja2Templates(directory="templates")
 
 @app.get("/")
 async def index(request: Request):
-    return templates.TemplateResponse(request, "index.html", {"title": "FastAPI App"})
+    return templates.TemplateResponse(request, "index.html")
 
 
 if __name__ == "__main__":
