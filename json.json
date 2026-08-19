@@ -1,0 +1,8 @@
+{  
+  "class":[
+    {"Name": "Mr PK", "Subject": "Science"},
+    {"Name": "Ms Czosnyka", "Subject": "Latin"},
+    {"Name": "Mr Bachmann", "Subject": "Social Studies"},
+    {"Name": "Mr Turner", "Subject": "Math"}
+  ]
+}

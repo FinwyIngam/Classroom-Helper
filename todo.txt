@@ -1,0 +1,4 @@
+1 get better at HTML and CSS
+2 work on CLASSHELPER.py
+3 work on website(formatting[both html and css])
+4 basically understand a JSON file, i can ask my dad
