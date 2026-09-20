@@ -1,8 +1,12 @@
 {  
   "class":[
-    {"Name": "Mr PK", "Subject": "Science"},
+    {"Name": "Mr Hermann", "Subject": "Science"},
     {"Name": "Ms Czosnyka", "Subject": "Latin"},
-    {"Name": "Mr Bachmann", "Subject": "Social Studies"},
-    {"Name": "Mr Turner", "Subject": "Math"}
+    {"Name": "Mr Sproull", "Subject": "Social Studies"},
+    {"Name": "Mr Sim", "Subject": "Math"}
+    {"Name": "Ms Heidi", "Subject": "CSI"}
+    {"Name": "Ms Schenk", "Subject": "Music"}
+    {"Name": "Mr Drake", "Subject": "CSI"}
+    {"Name": "Ms Tavel", "Subject": "English"}
   ]
 }
