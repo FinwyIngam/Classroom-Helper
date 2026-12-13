@@ -224,7 +224,7 @@ c = Courses()
 
 
 
-# c.LoadData("data.json")
+c.LoadData("data.json")
 while True:
     ui = input("").lower()
   

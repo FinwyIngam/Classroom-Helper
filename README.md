@@ -15,3 +15,9 @@
   - Replit
   - Web App (Fast API)
   - HTML/CSS
+
+## How to edit files and update GitHub repository
+  - git add . or git add <filename>
+  - git commmit -m "<required message>"
+  - git push
+### Only do this after the code works after you have fully tested it.
