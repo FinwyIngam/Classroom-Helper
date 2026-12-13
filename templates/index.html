@@ -9,10 +9,54 @@
     <link rel="stylesheet" href="{{ url_for('static', path ='/style.css')}}">
 </head>
 <body>
+
+    <div class="Tabs">
+        <button class="TabButton" onclick="Classhelper('Classes')">Classes</button>
+        <button class="TabButton" onclick="Classhelper('Grades')">Grades</button>
+    </div>
+    
     <h1>ClassHelper</h1>
 
     <h3>This is pretty much like google classroom but better</h3>
     
     <p><span class="indent">ClassHelper</span> is intended to help students organize and actually see their grade. You can see the average grade of a class and also use a grade predictor to see how much a grade that you get will affect your total grade.</p>
+    <table>
+        <tr>
+            <th>Classes</th>
+            <th>Grade</th>
+            <th>To Do</th>
+        </tr>
+        <tr>
+            <td>Class1</td>
+            <td>86</td>
+            <td>Homework Due Tomorrow</td>
+        </tr>
+        <tr>
+            <td>Class2</td>
+            <td>97</td>
+            <td>Test on Monday</td>
+        </tr>
+        <tr>
+            <td>Class3</td>
+            <td>89</td>
+            <td>You're Free!</td>
+        </tr>
+        <tr>
+            <td>Class4</td>
+            <td>94</td>
+            <td>You're Free!</td>
+        </tr>
+    </table>
+    <script>
+        function Classhelper(Tabs) {
+            var i;
+            var x = document.getElementsByClassName("Tabs");
+            for (i = 0; i < x.length; i++) {
+                x[i].style.display = "none";
+            }
+            document.getElementById(Tabs).style.display = "block";
+        }
+    </script>
+    
 </body>
 </html>

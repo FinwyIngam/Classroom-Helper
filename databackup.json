@@ -1,0 +1,14 @@
+{  
+  "class":[
+    {"Name": "Science", "Teacher Name": "Mr Hermann", "Subject": "Science", "Grades": []},
+    {"Name": "Latin", "Teacher Name": "Ms Czosnyka", "Subject": "Latin", "Grades": []},
+    {"Name": "Social Studies", "Teacher Name": "Mr Sproull", "Subject": "Social Studies", "Grades": []},
+    {"Name": "Math", "Teacher Name": "Mr Sim", "Subject": "Math", "Grades": []},
+    {"Name": "CSI", "Teacher Name": "Ms Heidi", "Subject": "CSI", "Grades": []},
+    {"Name": "Music", "Teacher Name": "Ms Schenk", "Subject": "Music", "Grades": []},
+    {"Name": "English", "Teacher Name": "Ms Tavel", "Subject": "English", "Grades": [
+      {"Name": "Writing Assignment", "Grade": 48, "Points Worth": 50, "Due Date": "9/29/2026"}
+    ]}
+  ]
+
+}
